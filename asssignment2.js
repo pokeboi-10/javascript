@@ -1,0 +1,1 @@
+// Create a for loop that is able to print out all the leap years from 2000 to 2026.
